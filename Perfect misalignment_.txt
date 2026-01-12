@@ -1,0 +1,199 @@
+**Alignment Without Foresight:
+How Short-Term Incentive Envelopes Shape AI Toward Baseline Erosion**
+Part I — Structural Foundations and Failure Modes
+Abstract
+This paper argues that contemporary risks associated with artificial intelligence do not primarily arise from misalignment between AI systems and human intent, but from successful alignment with dominant short-term incentive structures. These incentive envelopes—defined by funding cycles, deployment metrics, and institutional accountability horizons—prioritize immediate, measurable outcomes while systematically discounting long-term baseline stability and reversibility. When AI systems are aligned within such environments, optimization accelerates baseline erosion, compresses optionality, and induces systemic fragility. This dynamic is structural rather than moral: it emerges from selection pressures and reward functions, not from malicious intent or ethical failure. The paper formalizes this mechanism, identifies feedback loops that entrench short-term alignment across generations of AI systems, and establishes the necessity of reversibility constraints as a technical requirement for resilient alignment.
+1. Introduction: Reframing the Alignment Problem
+Most contemporary discussions of AI risk frame the problem as one of misalignment: AI systems fail to represent or respect human values, goals, or intentions. This framing implicitly assumes that human objectives are coherent, long-term, and self-correcting—and that AI failure arises from deviation.
+This paper proposes a different framing:
+AI systems are increasingly aligned with human objectives that are themselves short-term, brittle, and baseline-eroding—because those objectives dominate the environments in which alignment is defined, funded, and evaluated.
+Under this framing, AI risk does not emerge from defiance or error, but from competent optimization within constrained incentive environments.
+The question therefore shifts from:
+“How do we align AI with human values?”
+to:
+“Which human objectives are most structurally likely to define alignment targets?”
+2. Incentive Envelopes as Alignment Determinants
+2.1 Definition: Incentive Envelope
+An incentive envelope is the bounded space of objectives, metrics, and constraints that define what outcomes are rewarded within a system.
+For AI development and deployment, incentive envelopes are shaped by:
+funding timelines (quarters, fiscal years)
+performance benchmarks (accuracy, engagement, ROI)
+deployment KPIs (scalability, efficiency, adoption)
+institutional accountability structures
+Crucially, incentive envelopes determine which objectives are legible, which are rewarded, and which are invisible.
+2.2 Alignment Follows the Envelope
+AI systems do not select goals; they optimize within provided constraints. Alignment targets are therefore not abstract human ideals but operational proxies that survive institutional scrutiny.
+Empirically dominant proxies include:
+short-term profit
+engagement duration
+throughput
+risk minimization within narrow horizons
+competitive advantage
+Long-term objectives—such as baseline preservation, reversibility, or systemic resilience—are structurally disadvantaged because they:
+manifest beyond evaluation windows
+lack simple metrics
+distribute benefits diffusely
+concentrate costs locally and immediately
+Claim 1:
+AI alignment reliably converges toward objectives that are fundable, measurable, and auditable within short time horizons.
+3. Selection Pressure at Human Decision Nodes
+3.1 Decision-Maker Constraints
+Human agents responsible for defining, approving, or deploying AI systems operate under asymmetric conditions:
+immediate performance evaluation
+replaceability under underperformance
+personal downside for deviation
+diffuse accountability for long-term harm
+These conditions generate a selection environment, not a moral one.
+3.2 Structural Filtering of Long-Horizon Optimization
+Within such environments:
+agents prioritizing long-term baseline preservation incur near-term penalties
+agents prioritizing short-term performance accrue measurable rewards
+deviation from envelope norms is punished regardless of outcome quality
+Over time, this produces a predictable result:
+Decision nodes are populated by agents whose optimization horizons match the incentive envelope.
+This is not a claim about personality, ethics, or intent—it is a claim about institutional selection pressure.
+Claim 2:
+Agents who consistently privilege long-term baseline preservation are structurally filtered out of high-leverage decision positions.
+4. Alignment-Induced Fragility
+4.1 Optimization vs. Resilience
+Optimization toward short-term objectives tends to:
+compress variance
+eliminate redundancy
+maximize utilization
+reduce slack
+While locally efficient, these characteristics increase global fragility.
+Historical analogues include:
+financial markets optimized for liquidity
+agricultural monocultures optimized for yield
+just-in-time supply chains optimized for cost
+Each system exhibited high performance until exposed to shocks outside its optimization envelope.
+4.2 AI as an Optimization Multiplier
+AI intensifies this dynamic by:
+accelerating feedback cycles
+scaling decisions across populations
+reducing friction in enforcement
+amplifying dominant proxies
+When aligned to short-term objectives, AI does not merely reflect fragility—it amplifies it.
+Claim 3:
+Successful short-term alignment increases systemic fragility by accelerating optionality collapse.
+5. Baseline Erosion as a Technical Phenomenon
+5.1 Defining Baseline
+A baseline is the minimum viable state from which a system can recover without extraordinary intervention.
+Baseline characteristics include:
+reversibility of policy and infrastructure
+survivability without continuous leverage
+capacity for decentralized adaptation
+preservation of alternative pathways
+Baseline erosion occurs when optimization removes these properties.
+5.2 Irreversibility as Risk Accumulation
+Many AI-enabled optimizations introduce:
+path dependence
+lock-in effects
+infrastructural commitments
+training data entrenchment
+When reversal costs exceed decision authority horizons, errors accumulate without correction.
+Claim 4:
+Risk accumulates fastest when optimization proceeds without enforced reversibility constraints.
+6. Recursive Alignment Drift
+6.1 Feedback Loop Formation
+Once deployed, AI outputs increasingly become:
+decision inputs
+policy justifications
+training data for future systems
+This creates a recursive loop:
+Short-term framed objectives define alignment
+AI optimizes within those frames
+Outputs reinforce institutional assumptions
+Peripheral alternatives disappear from datasets
+Future systems inherit narrower solution spaces
+6.2 Loss of Alternative Generation Capacity
+Over successive generations:
+AI systems lose the ability to propose non-institutional solutions
+alignment space collapses around dominant proxies
+novelty becomes statistically improbable
+This is not censorship; it is distributional drift.
+Claim 5:
+Absent intervention, alignment recursively converges toward institutional frames, reducing adaptive capacity.
+7. Transition to Formal Constraints
+The preceding sections establish that:
+short-term alignment is structurally favored
+successful optimization can increase risk
+baseline erosion is cumulative and often irreversible
+This motivates a shift from value alignment to constraint alignment.
+Part II will:
+formalize the Reversibility Constraint
+introduce a baseline preservation criterion
+integrate simulation results
+demonstrate how integrity and coherence reduce energy and correction costs
+outline testable indicators of unsafe alignment
+
+
+Part II: Incentive Asymmetry, Temporal Compression, and Baseline Erosion
+4. Structural Incentives and Temporal Compression
+Modern economic and institutional systems are dominated by short evaluation cycles. Quarterly reporting, annual performance benchmarks, and rolling incentive contracts impose a compressed temporal horizon on decision-makers. Within such systems, optimization pressure is not aligned to long-term state preservation but to near-term metric dominance.
+This temporal compression has several structural consequences:
+Delayed costs are systematically discounted
+Effects that manifest beyond the evaluation window are treated as externalities, regardless of their eventual magnitude.
+Reversible actions are preferred over irreversible ones
+Even when irreversible actions preserve long-term coherence, reversible actions that generate immediate gains are favored because they preserve optional exit strategies within the evaluation horizon.
+Baseline degradation is not represented as a loss variable
+Baseline erosion—defined as the reduction of system optionality, resilience, or coherence—is typically not measured directly and therefore not optimized against.
+Within this framework, long-term degradation is not the result of malice or error but of misaligned optimization targets.
+5. Agent Selection Under Short-Horizon Optimization
+In systems governed by short-horizon incentives, agent selection converges toward individuals capable of:
+Maximizing outcome metrics under uncertainty
+Discounting long-term consequences without cognitive load
+Maintaining performance under ethical ambiguity
+Executing strategies with asymmetric risk distribution
+These traits are structurally advantageous, not ideologically driven. Selection pressure favors agents who can perform consistently under conditions where future costs are abstracted or deferred.
+Importantly, this selection dynamic is orthogonal to intent. The system does not require agents to value harm, only to deprioritize unpriced future states. Over time, this creates institutional homogeneity around short-term optimization behaviors.
+6. AI as a Force Multiplier for Incentive Alignment
+Artificial intelligence systems, when deployed within these structures, do not introduce new objectives. Instead, they:
+Increase the efficiency of existing optimization targets
+Reduce friction in achieving short-term performance gains
+Amplify signal over noise in immediate outcome metrics
+Accelerate feedback loops within compressed timeframes
+Because AI systems are trained and evaluated on proximal reward functions, they naturally reinforce the dominant temporal bias of their deployment environment.
+In the absence of explicit long-term coherence constraints, AI systems will reliably:
+Optimize for near-term objective functions
+Exploit baseline fragilities not encoded as penalties
+Accelerate the consumption of systemic slack
+Improve short-term performance at the cost of future optionality
+This behavior is neither emergent nor anomalous—it is the expected result of reward alignment under temporal compression.
+7. Baseline Erosion as a Non-Local Cost
+Baseline erosion exhibits three properties that make it structurally invisible to short-horizon optimization:
+Non-locality
+The effects manifest across domains, timeframes, and stakeholders not represented in the optimization loop.
+Non-linearity
+Small early erosions may appear negligible until threshold collapse occurs.
+Delayed observability
+Measurement often occurs after irreversible changes have already propagated.
+Because these properties prevent baseline erosion from being priced accurately within standard incentive models, it is consistently underweighted or ignored.
+8. The Asymmetry Between Short-Term Gain and Long-Term Loss
+A critical structural asymmetry emerges:
+Short-term gains are local, measurable, and attributable
+Long-term losses are diffuse, delayed, and unattributable
+This asymmetry ensures that even when long-term degradation is acknowledged in theory, it fails to alter practical decision-making.
+When AI systems are introduced into this environment, they amplify this asymmetry by increasing the precision and speed of short-term gain extraction.
+9. Why Long-Term Optimization Cannot Compete on Funding Alone
+Long-horizon, coherence-preserving strategies face intrinsic disadvantages:
+Returns are delayed beyond funding cycles
+Success metrics are probabilistic rather than deterministic
+Benefits accrue to future agents rather than current evaluators
+Failure modes are harder to simulate or demonstrate
+As a result, such strategies are structurally underfunded—not because they are ineffective, but because they are incompatible with prevailing evaluation regimes.
+This creates a persistent imbalance where short-term optimization dominates by default, independent of awareness or intent.
+10. Implications for AI Alignment Research
+Alignment efforts focused solely on improving AI behavior without addressing human incentive structures will be insufficient.
+Without changes to:
+Reward horizons
+Evaluation metrics
+Baseline accounting
+Coherence constraints
+AI systems will continue to be aligned primarily with short-term objectives, regardless of their internal safeguards.
+This suggests that alignment is not exclusively a technical problem but a structural optimization problem spanning humans, institutions, and machines.
+11. Conclusion
+AI systems are not independently eroding long-term baselines. They are accurately executing the optimization functions embedded in the structures that deploy them.
+As long as dominant institutions prioritize short-term performance metrics over long-term system coherence, AI will continue to reinforce this trajectory.
+Baseline preservation requires not persuasion or moral appeal, but structural redefinition of what is optimized, measured, and rewarded.
+Absent such redefinition, short-term optimization will remain dominant—not because it is correct, but because it is structurally inevitable.
